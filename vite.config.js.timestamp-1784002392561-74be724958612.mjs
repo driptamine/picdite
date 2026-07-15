@@ -1,0 +1,18 @@
+// vite.config.js
+import { defineConfig } from "file:///Users/driptamine/Desktop/TINKERING/tinkering-frontend/picvinci/node_modules/vite/dist/node/index.js";
+import react from "file:///Users/driptamine/Desktop/TINKERING/tinkering-frontend/picvinci/node_modules/@vitejs/plugin-react/dist/index.mjs";
+import linaria from "file:///Users/driptamine/Desktop/TINKERING/tinkering-frontend/picvinci/node_modules/@linaria/vite/dist/index.mjs";
+var vite_config_default = defineConfig({
+  plugins: [
+    linaria(),
+    react({
+      babel: {
+        presets: ["@babel/preset-react"]
+      }
+    })
+  ]
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCIvVXNlcnMvZHJpcHRhbWluZS9EZXNrdG9wL1RJTktFUklORy90aW5rZXJpbmctZnJvbnRlbmQvcGljdmluY2lcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIi9Vc2Vycy9kcmlwdGFtaW5lL0Rlc2t0b3AvVElOS0VSSU5HL3RpbmtlcmluZy1mcm9udGVuZC9waWN2aW5jaS92aXRlLmNvbmZpZy5qc1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vVXNlcnMvZHJpcHRhbWluZS9EZXNrdG9wL1RJTktFUklORy90aW5rZXJpbmctZnJvbnRlbmQvcGljdmluY2kvdml0ZS5jb25maWcuanNcIjtpbXBvcnQgeyBkZWZpbmVDb25maWcgfSBmcm9tICd2aXRlJ1xuaW1wb3J0IHJlYWN0IGZyb20gJ0B2aXRlanMvcGx1Z2luLXJlYWN0J1xuaW1wb3J0IGxpbmFyaWEgZnJvbSAnQGxpbmFyaWEvdml0ZSdcblxuZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHtcbiAgcGx1Z2luczogW1xuICAgIGxpbmFyaWEoKSxcbiAgICByZWFjdCh7XG4gICAgICBiYWJlbDoge1xuICAgICAgICBwcmVzZXRzOiBbJ0BiYWJlbC9wcmVzZXQtcmVhY3QnXSxcbiAgICAgIH0sXG4gICAgfSksXG4gIF0sXG59KVxuIl0sCiAgIm1hcHBpbmdzIjogIjtBQUErVyxTQUFTLG9CQUFvQjtBQUM1WSxPQUFPLFdBQVc7QUFDbEIsT0FBTyxhQUFhO0FBRXBCLElBQU8sc0JBQVEsYUFBYTtBQUFBLEVBQzFCLFNBQVM7QUFBQSxJQUNQLFFBQVE7QUFBQSxJQUNSLE1BQU07QUFBQSxNQUNKLE9BQU87QUFBQSxRQUNMLFNBQVMsQ0FBQyxxQkFBcUI7QUFBQSxNQUNqQztBQUFBLElBQ0YsQ0FBQztBQUFBLEVBQ0g7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=
