@@ -9,7 +9,7 @@ import Toolbar from './components/left/Toolbar';
 import LayersPanel from './components/right/LayersPanel';
 import HistoryPanel from './components/right/HistoryPanel';
 import StatusBar from './components/bottom/StatusBar';
-import CanvasV10 from './components/main/CanvasV10_recent_order';
+import Canvas from './components/main/Canvas';
 
 import './styles.css';
 
@@ -263,7 +263,7 @@ function App() {
         </div>
 
         <div className="canvas-workspace">
-          <CanvasV10
+          <Canvas
             selectedTool={selectedTool}
             layers={layers}
             setLayers={setLayersTracked}
